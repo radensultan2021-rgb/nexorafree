@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+}
+
+/* HEADER IMAGE */
+.header {
+  width: 100%;
+  height: 180px;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* TITLE */
+.app-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 12px 0 18px;
+  letter-spacing: 1px;
+}
+
+/* FEATURE LIST */
+.section {
+  padding: 0 16px;
+}
+
+.feature {
+  background: #0f0f0f;
+  border-radius: 14px;
+  padding: 14px 14px 14px 18px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.feature::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  background: #ff2e2e;
+  border-radius: 3px;
+}
+
+.feature-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.feature-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.feature-status {
+  color: #ff2e2e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.feature-desc {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #bdbdbd;
+}
+
+/* SWITCH */
+.switch {
+  margin-top: 10px;
+}
+
+.switch input {
+  appearance: none;
+  width: 40px;
+  height: 20px;
+  background: #333;
+  border-radius: 20px;
+  position: relative;
+}
+
+.switch input::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  background: #777;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: 0.2s;
+}
+
+.switch input:checked {
+  background: #ff2e2e;
+}
+
+.switch input:checked::before {
+  transform: translateX(20px);
+  background: #fff;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 26px 10px 30px;
+  font-size: 13px;
+}
+
+.footer .dev {
+  color: #ff2e2e;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <img src="denzzxmodz.png" alt="DenzzXMODZ Header">
+</div>
+
+<div class="app-title">NEXORA (FREE)</div>
+
+<div class="section">
+
+  <div class="feature">
+    <div class="feature-header">
+      <div class="feature-title">DPI Smart AI</div>
+      <div class="feature-status">40%</div>
+    </div>
+    <div class="feature-desc">Adjusts DPI automatically when the game is launched.</div>
+    <div class="switch"><input type="checkbox"></div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-header">
+      <div class="feature-title">HeadTrick Mode</div>
+      <div class="feature-status">15%</div>
+    </div>
+    <div class="feature-desc">Smoother drag movement and reduced crosshair shake.</div>
+    <div class="switch"><input type="checkbox"></div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-header">
+      <div class="feature-title">Optimize GO</div>
+      <div class="feature-status">Basic</div>
+    </div>
+    <div class="feature-desc">Optimizes system performance during gameplay.</div>
+    <div class="switch"><input type="checkbox"></div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-header">
+      <div class="feature-title">Touch Tracker</div>
+      <div class="feature-status">Basic</div>
+    </div>
+    <div class="feature-desc">Detects screen touch input in real time.</div>
+    <div class="switch"><input type="checkbox"></div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-header">
+      <div class="feature-title">Rapid AimTrack</div>
+    </div>
+    <div class="feature-desc">Optimizes screen response during drag movement.</div>
+    <div class="switch"><input type="checkbox"></div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="dev">Dev : DenzzxMODZ</div>
+  <div>tiktok : @denzz.999</div>
+  <div>WhatsApp Number : +62 895-3936-53829</div>
+</div>
+
+</body>
+  </html>
